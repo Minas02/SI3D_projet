@@ -1,5 +1,6 @@
 .idea/
 .vscode/
+out/
 data/
 bin/
 build-debug/

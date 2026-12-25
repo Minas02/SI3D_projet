@@ -5,6 +5,8 @@
 #include <iostream>
 #include <string>
 #include <vector>
+#include <climits>
+#include <algorithm>
 
 #include "app.h"
 #include "app_camera.h"
@@ -29,7 +31,8 @@ class Projet : public App {
   protected:
     Mesh m_scene;
 
-    std::vector<Color> m_diffuse;
+    std::vector<GLuint> m_textures;
+    std::vector<TriangleGroup> m_groups;
 
     GLuint m_program;
     GLuint m_vao;
